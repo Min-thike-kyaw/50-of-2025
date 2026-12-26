@@ -18,14 +18,14 @@ The primary goal is to understand how modern language models work internally by 
 
 ### Phase 1: Understanding the Foundations
 
-- [ ] Understand tokenization and vocabulary construction.
-- [ ] Implement text tokenization.
-- [ ] Convert text into token IDs.
-- [ ] Implement token embeddings.
-- [ ] Understand positional embeddings.
-- [ ] Prepare training datasets.
-- [ ] Implement input-target sequence generation.
-- [ ] Understand batching and data loading.
+- [x] Understand tokenization and vocabulary construction.
+- [x] Implement text tokenization.
+- [x] Convert text into token IDs.
+- [x] Implement token embeddings.
+- [x] Understand positional embeddings.
+- [x] Prepare training datasets.
+- [x] Implement input-target sequence generation.
+- [x] Understand batching and data loading.
 
 ### Phase 2: Attention Mechanism
 

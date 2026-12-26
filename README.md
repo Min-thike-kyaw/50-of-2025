@@ -17,6 +17,7 @@ Welcome to my **50 Projects Repository**! This repository is a collection of **5
 | 2 | Nft Marketplace | Blockchain, NFT, DApp | ✅ |
 | 3 | BlockLite (Custom Blockchain) | Blockchain | ✅ |
 | 4 | P2PMessaging | Web Development | ✅ |
+| 5 | Custom LLM | AI, Machine Learning | 🔄 |
 
 ## How to Use This Repo
 1. Clone the repository:
