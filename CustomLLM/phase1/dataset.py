@@ -18,7 +18,6 @@ class GPTDatasetV1:
         return self.input_ids[idx], self.target_ids[idx]
 
 def create_data_loader_v1(txt, batch_size, max_length = 256, stride = 128, shuffle = True, drop_last = True, num_workers = 0):
-    print("I am here ======>")
     tokenizer = tiktoken.get_encoding("gpt2")
     dataset = GPTDatasetV1(txt, tokenizer, max_length, stride)
     dataloader = torch.utils.data.DataLoader(
